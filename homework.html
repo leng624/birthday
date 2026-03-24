@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>优购商城</title>
+    <style>
+        body {font-family:Arial;margin:0}
+        .container {max-width:1200px;margin:0 auto;padding:0 10px}
+        header {padding:15px 0;border-bottom:1px solid #eee;display:flex;align-items:center;gap:20px}
+        .logo {font-size:24px;color:#f60;font-weight:bold}
+        .search {flex:1;padding:8px;border:1px solid #ddd;border-radius:4px}
+        nav {background:#333;color:#fff;padding:10px}
+        .nav-list {display:flex;gap:15px;justify-content:center}
+        .banner {width:100%;height:150px;margin:15px 0}
+        .features, .products {display:flex;gap:15px;margin:20px 0}
+        .feature, .product {flex:1;padding:15px;border:1px solid #eee}
+        .product img {width:100%;height:100px;object-fit:contain}
+        .price {color:#f60;font-weight:bold;margin:10px 0}
+        .btn {background:#f60;color:#fff;padding:8px;width:100%;border:none;border-radius:4px}
+        footer {background:#333;color:#fff;padding:20px;margin-top:30px}
+        .footer-cols {display:flex;gap:30px}
+        .copyright {text-align:center;margin-top:20px;color:#aaa}
+    </style>
+</head>
+<body>
+    <header class="container">
+        <div class="logo">优购</div>
+        <input class="search" placeholder="搜索商品">
+        <div style="display:flex;gap:10px">
+            <span>登录</span>
+            <span>购物车</span>
+        </div>
+    </header>
+
+    <nav class="container">
+        <div class="nav-list">
+            <span>首页</span>
+            <span>数码</span>
+            <span>服饰</span>
+            <span>食品</span>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="banner">
+            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        
+        <div class="features">
+            <div class="feature">🚚 快速配送</div>
+            <div class="feature">🛡️ 正品保障</div>
+            <div class="feature">↩️ 无忧退货</div>
+        </div>
+        
+        <h2>热门商品</h2>
+        
+        <div class="products">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                <h3>智能手机</h3>
+                <div class="price">¥3,299</div>
+                <button class="btn">加入购物车</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                <h3>运动跑鞋</h3>
+                <div class="price">¥399</div>
+                <button class="btn">加入购物车</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container">
+        <div class="footer-cols">
+            <div>
+                <h3>关于我们</h3>
+                <p>优质购物平台</p>
+            </div>
+            <div>
+                <h3>帮助中心</h3>
+                <p>购物流程</p>
+                <p>常见问题</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 优购商城 版权所有</p>
+        </div>
+    </footer>
+</body>
+</html>
